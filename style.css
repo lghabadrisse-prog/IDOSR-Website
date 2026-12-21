@@ -1,5 +1,6 @@
 body {
-    background-color: #f4f1e8;
+    background: linear-gradient(#0b1437, #1f1b4d);
+    background-attachment: fixed;
     font-family: Tahoma, Arial, sans-serif;
     text-align: center;
     margin: 30px auto;
@@ -8,23 +9,32 @@ body {
 }
 
 h1 {
-    color: #1b5e3b;
+    color: #f5c96b;
     font-size: 40px;
 }
 
+h1::before { content: "🌙 "; }
+h1::after { content: " 🏮"; }
+
+h3 {
+    color: #ffffff;
+    font-size: 25px;
+}
+
 section {
-    background-color: white;
-    border-radius: 12px;
+    background-color: #fdf6e3;
+    border: 3px solid #d4a843;
+    border-radius: 20px;
     padding: 15px 20px;
     margin-bottom: 20px;
 }
 
 h2 {
-    color: #a0782c;
+    color: #8a5a00;
 }
 
 p {
-    color: #333333;
+    color: #222222;
     font-size: 20px;
     line-height: 1.9;
 }
@@ -35,4 +45,7 @@ span {
     font-weight: bold;
 }
 
-h3 { color: blue; font-size: 25px; }
+.ramadan {
+    color: #f5c96b;
+    font-size: 30px;
+}
